@@ -11,7 +11,7 @@ public class Test {
 	
 	public static void main(String[] args) {
 		ApplicationContext container = new AnnotationConfigApplicationContext(Config.class);
-
+		
 		
 	}
 

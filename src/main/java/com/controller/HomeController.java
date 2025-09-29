@@ -1,6 +1,7 @@
 package com.controller;
 
 import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.ResponseBody;
 
@@ -15,6 +16,11 @@ public class HomeController {
 	@RequestMapping("/home2")
 	@ResponseBody
 	public String home2() {
+		return "home";
+	}
+	
+	@GetMapping("/")
+	public String home3() {
 		return "home";
 	}
 
